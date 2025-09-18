@@ -409,7 +409,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ---
 
-Thanks for reading! If you found this repository helpful, please star it and share it with others. For questions, feedback, or suggestions, feel free to reach out to me on [GitHub](https://github.com/hoangsonww).
+Thanks for reading! If you found this repository helpful, please star it and share it with others. For questions, feedback, or suggestions, feel free to reach out to me on [GitHub](https://github.com/NagireddygariDinesh)
 
 [**⬆️ Back to top**](#end-to-end-data-pipeline-with-batch--streaming-processing)
 # kafka-end-to-end-pipeline
